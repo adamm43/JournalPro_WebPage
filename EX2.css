@@ -1,0 +1,152 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* ===== Header ===== */
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background: #1abc9c;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #16a085;
+    height: 60px;
+}
+
+.nav-item {
+    flex: 1;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 15px 0;
+    transition: background 0.3s, color 0.3s;
+}
+
+.nav-item:hover {
+    background: #1abc9c;
+    color: #fff;
+}
+
+/* ===== Section Accueil ===== */
+.intro {
+    padding: 60px 20px;
+    text-align: center;
+    background: #caf0f8;
+}
+
+.intro h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #023e8a;
+}
+
+.intro p {
+    font-size: 1.1rem;
+}
+
+/* ===== Section Articles ===== */
+.articles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.stat {
+    flex: 1 1 250px;
+    background: #3498db;
+    color: white;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+}
+
+.stat figure img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+details summary {
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+details p {
+    margin-top: 5px;
+}
+
+/* ===== Section Contact ===== */
+.subscription {
+    background: #90e0ef;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.subscription h2 {
+    color: #023e8a;
+    margin-bottom: 15px;
+}
+
+.subscription p {
+    margin-bottom: 20px;
+}
+
+.subscription form input[type="email"] {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #0077b6;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.subscription form button {
+    padding: 10px 20px;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.subscription form button:hover {
+    background-color: #023e8a;
+}
+
+/* ===== Footer ===== */
+.footer {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer .social a {
+    color: #1abc9c;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer .social a:hover {
+    color: white;
+}
